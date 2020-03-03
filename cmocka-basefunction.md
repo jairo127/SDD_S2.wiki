@@ -1,5 +1,10 @@
 # Fonctions de test basique de CMocka
 
+Compilation avec cmocka
+```
+gcc *.c -o tests -Wall -Wextra -l cmocka
+```
+
 ```
 void 	assert_true (scalar expression)
  	Assert that the given expression is true.
